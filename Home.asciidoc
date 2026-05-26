@@ -4,6 +4,6 @@ For more information about the course, see the README.
 
 This is a list of the students in the course:
 
-* [Placeholder student 1]
-* [Placeholder student 2]
-* [Placeholder student 3]
+* link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Student-1-example[Student 1 example]
+* Student 2 example
+* Etc.
