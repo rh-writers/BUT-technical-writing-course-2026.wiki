@@ -10,3 +10,4 @@
 
 == Series
 * Vinland Saga
+* The Bear
