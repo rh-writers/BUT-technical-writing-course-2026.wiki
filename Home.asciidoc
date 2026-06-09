@@ -22,5 +22,5 @@ This is a list of the students in the course:
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Barry's--page[The fanciest 🅱️loke on the whole isle]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Luk%C3%A1%C5%A1[Lukáš]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/kiwi/Eliska[Eliska]
-* link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/[Title]
+* https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Title[Title]
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Spice-dad-or-mom)))))[spice-mom-or-dad]
