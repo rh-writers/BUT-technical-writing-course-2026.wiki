@@ -8,8 +8,8 @@ This is a list of the students in the course:
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Student-2-example[Student 2 example]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Adam[adam]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/About-Pata[Patrik]
-* link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Vojěch
-* https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Great-Concorde[Great Concorde]
+* link:https://github.com/rh-writers/BUT-technical-writing-course-2026.wiki.git/Vojěch
+* link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Great-Concorde[Great Concorde]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Bohuslav[Bohuslav Martin]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/SomethnFishy[SomethnFishy]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Stejskal[Stejskal]
