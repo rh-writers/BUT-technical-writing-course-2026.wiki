@@ -1,20 +1,19 @@
 = Martin Bohuslav
 
 👁️👄👁️ 
-LIKES
 
-[LIKES]
-----
+.LIKES
+====
 Guns 👍 
 Monster Energy 👍 
 GL Romance Manga 👍 
 Anime 👍 
-----
-DISLIKES
+====
 
-[DISLIKES]
-----
-Himself 💀 
-----
+.DISLIKES
+====
+Himself 💀
+BL 💀 
+====
 
-image::https://pbs.twimg.com/media/HKRcLJ1XIAAq3GG?format=jpg&name=large[IANmylove]
+image::https://pbs.twimg.com/media/HKRcLJ1XIAAq3GG?format=jpg&name=large[GunJesus,300,300]
