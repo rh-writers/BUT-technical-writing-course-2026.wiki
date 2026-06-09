@@ -9,4 +9,3 @@ This is a list of the students in the course:
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Adam[adam]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/About-Pata
 * https://github.com/rh-writers/BUT-technical-writing-course-2026.wiki.git
-* link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Stejskal[Stejskal]
