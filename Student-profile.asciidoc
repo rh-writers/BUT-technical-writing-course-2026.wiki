@@ -1,0 +1,23 @@
+= Student profile
+
+= Likes
+-Motorsport
+
+-Hiking
+
+-Weight lifting
+
+-Computer games
+
+-Fishing
+
+-Coffee
+
+-Metal music
+
+= Dislikes
+-Dill
+
+-Czech rap
+
+-Anime
