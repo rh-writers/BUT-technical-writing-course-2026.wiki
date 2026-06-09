@@ -11,7 +11,6 @@ This is a list of the students in the course:
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Vojěch[Vojtěch]
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Great-Concorde[Great Concorde]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Bohuslav[Bohuslav Martin]
-* link:https://youtu.be/Aq5WXmQQooo?si=2PGA456LPTbv8au_ [Lobner]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/SomethnFishy[SomethnFishy]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Stejskal[Stejskal]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/BIO_Hykos#about-me
