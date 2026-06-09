@@ -3,7 +3,7 @@
 == Movie
 * Intouchables
 
-== Song
+== Songs
 1. Lady - Hear Me Tonight by Modjo
 2. Digital Love by Daft Punk
 
