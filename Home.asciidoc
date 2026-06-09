@@ -20,7 +20,7 @@ This is a list of the students in the course:
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/BIO_Hykos[BIO-Hykos]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/BIO[Dave]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Bo%C5%99ek-Kostl%C3%A1n[Bořek Kostlán]
-* link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Barry's--page[The fanciest 🅱️loke on the whole isle]
+* https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Barry's--page[The fanciest 🅱️loke on the whole isle]
 
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Title[Title]
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Spice-dad-or-mom)))))[spice-mom-or-dad]
