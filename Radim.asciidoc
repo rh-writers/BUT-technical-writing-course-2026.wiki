@@ -1,0 +1,20 @@
+= *Name card about myself*
+
+== *Name*
+Radim Janáček
+
+== *My hobbies*
+* music, 
+* football, 
+* travelling 
+* swimming (_occasionally_)
+
+== *Favourite interprets*
+* J. Cole
+* Kendrick Lamar
+* Sergei Barracuda
+
+== *Goals*
+. succesfully graduate from VUT
+. get more tattoos
+. buy a long-haired daschund
