@@ -30,3 +30,4 @@ This is a list of the students in the course:
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/tsundere[tsundere]
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Sejbal[Sejbal]
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/sabaka[SABAKA]
+* https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/%C5%A0%C5%A5astn%C3%BD[Šťastný]
