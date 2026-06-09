@@ -1,0 +1,25 @@
+= My bio boi
+
+** Name: Barry
+** Surname: Brew
+** Age: 35
+** Occupation: 🅱️ritish 🅱️loke
+** Affiliation: Queen's royal guard
+
+
+=== I am quite fond of:
+-----
+* Technology
+* Cats(not the movie tho)
+* Nature
+* Clash Royale audios(those who know)
+-----
+
+=== I am not really fond of :
+
+-----
+* Hairloss
+* Work
+* Lists
+* Hypocrisy
+-----
