@@ -12,4 +12,4 @@ This is a list of the students in the course:
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Great-Concorde[Great Concorde]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Bohuslav[Bohuslav Martin]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/SomethnFishy[SomethnFishy]
-* https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Sejbal[Sejbal]
+* link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Stejskal[Stejskal]
