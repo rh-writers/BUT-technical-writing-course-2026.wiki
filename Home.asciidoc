@@ -16,8 +16,6 @@ This is a list of the students in the course:
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Stejskal[Stejskal]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Luk%C3%A1%C5%A1[Lukáš]
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Radim[Radim]
-* https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/its-freaking-hot-out-there[ilkhan G.]
-* https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/its-freaking-hot-out-there[Ilkhan G.]
 * link:https://youtu.be/Aq5WXmQQooo?si=2PGA456LPTbv8au_[Lobner]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/BIO_Hykos[BIO-Hykos]
 * link:https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/BIO[Dave]
