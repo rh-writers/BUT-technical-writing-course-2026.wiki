@@ -1,7 +1,8 @@
 = Favourite stuff
 
-== Movie
+== Movies
 * Intouchables
+* Parasite
 
 == Songs
 1. Lady - Hear Me Tonight by Modjo
