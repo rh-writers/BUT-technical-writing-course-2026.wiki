@@ -1,7 +1,7 @@
 = *Name card about myself*
 
-== *Name*
-Radim Janáček
+== *Intro*
+Hi, I am Radim. yep, that is the intro...moving on to hobbies
 
 == *My hobbies*
 * music, 
