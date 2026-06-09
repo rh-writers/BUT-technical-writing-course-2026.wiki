@@ -1,0 +1,1 @@
+https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/tsundere/_edit[tsundere]
