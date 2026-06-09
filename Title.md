@@ -1,2 +1,1 @@
 I'm Joker and I'm writing about myself now. I like dogs.Cats, too. Living my best life, hopefully. I'm friendly and talkative, think that y'all didn't notice that. I'm very funny in my native language too(I copied it from my friend who is sitting next to me but it's true!)
-https://github.com/rh-writers/BUT-technical-writing-course-2026.wiki.git
