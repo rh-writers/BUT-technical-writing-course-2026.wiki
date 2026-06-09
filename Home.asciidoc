@@ -28,3 +28,4 @@ This is a list of the students in the course:
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/I-love-you-all[I love you all]
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/About-me[DN]
 * https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/Something-about-me[Something about me]
+* https://github.com/rh-writers/BUT-technical-writing-course-2026/wiki/tsundere[tsundere]
